@@ -1,0 +1,10 @@
+{
+  "autodeskProduct": "Fusion360",
+  "type": "script",
+  "author": "Claude",
+  "description": {
+    "": "Builds three Hot Wheels 6-car display concept prototypes"
+  },
+  "supportedOS": "windows|mac",
+  "editEnabled": true
+}

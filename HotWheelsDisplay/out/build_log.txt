@@ -1,0 +1,21 @@
+== building A Pit Lane
+  "1": sketch-x angle 90 deg, up 180 deg, cut=True
+  "4": sketch-x angle 90 deg, up 180 deg, cut=True
+  "2": sketch-x angle 90 deg, up 180 deg, cut=True
+  "5": sketch-x angle 90 deg, up 180 deg, cut=True
+  "3": sketch-x angle 90 deg, up 180 deg, cut=True
+  "6": sketch-x angle 90 deg, up 180 deg, cut=True
+  "PIT LANE": sketch-x angle 90 deg, up 180 deg, cut=True
+A Pit Lane: 142.0 x 204.0 x 86.0 mm, solid volume 913 cm3 (1132 g if 100% PLA), zmin 0.00 mm, solid=True
+== building B Le Mans Grid
+  "1": sketch-x angle 90 deg, up 180 deg, cut=True
+  "2": sketch-x angle 90 deg, up 180 deg, cut=True
+  "3": sketch-x angle 90 deg, up 180 deg, cut=True
+  "4": sketch-x angle 90 deg, up 180 deg, cut=True
+  "5": sketch-x angle 90 deg, up 180 deg, cut=True
+  "6": sketch-x angle 90 deg, up 180 deg, cut=True
+B Le Mans Grid: 236.0 x 244.0 x 66.0 mm, solid volume 1218 cm3 (1511 g if 100% PLA), zmin 0.00 mm, solid=True
+== building C Hex Garage
+  "GARAGE": sketch-x angle 90 deg, up 180 deg, cut=True
+C Hex Garage: 210.0 x 130.1 x 214.8 mm, solid volume 814 cm3 (1009 g if 100% PLA), zmin 0.00 mm, solid=True
+DONE
